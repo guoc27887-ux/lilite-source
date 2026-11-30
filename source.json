@@ -905,6 +905,28 @@
       "size": 23579538,
       "versionDate": "2026-11-25",
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "i短剧 iDuanJu",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "短剧、小说与四源音乐聚合（上游原版）",
+      "localizedDescription": "i短剧 iDuanJu 上游 v1.6（build 47）原版 IPA，未签名，最低 iOS 16。短剧加小说（Legado 书源）加音乐模块：网易云、QQ、酷狗、汽水四源聚合，汽水扫码登录已修。SHA-256 已与官方 SHA256SUMS 核对一致。在 LCSign 里用自己的证书签名安装。尚未真机验收。",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/iduanju-1.6b47/STV-1.6b47-unsigned.ipa",
+          "size": 57771555,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/iduanju-icon.png",
+      "version": "1.6",
+      "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/iduanju-1.6b47/STV-1.6b47-unsigned.ipa",
+      "size": 57771555,
+      "versionDate": "2026-11-28",
+      "minOSVersion": "16.0"
     }
   ],
   "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/icon.png"
