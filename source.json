@@ -1062,6 +1062,28 @@
    "size": 123421588,
    "versionDate": "2026-11-17",
    "minOSVersion": "15.0"
+  },
+  {
+   "name": "Dwell 微博",
+   "bundleIdentifier": "cc.tiantian.WeiboH5Client",
+   "developerName": "tiantian",
+   "subtitle": "第三方微博客户端，iOS 18 降级测试版（原版要求 iOS 26）",
+   "localizedDescription": "Dwell 微博 1.2（build 2026.12.2）iOS 18 降级测试包。原包是巨魔商店版，最低系统 iOS 26.0；此包已将主 App、小组件 DwellWidgets、共享框架 DwellSharedCore 三处 Info.plist 与三个二进制的最低系统统一改为 18.0，未签名，用 LCSign 签名后安装。未真机验证：若 App 内部调用了 iOS 26 独占接口，打开会闪退，属已知风险。原包 sha256 7c3784073d37c76a132097e1f92a5c65f6b91aa15ca6bfa941a5751cbef209a2。",
+   "versions": [
+    {
+     "version": "1.2",
+     "date": "2026-12-05",
+     "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/dwell-1.2-ios18/Dwell-1.2-ios18-test.ipa",
+     "size": 140047607,
+     "minOSVersion": "18.0"
+    }
+   ],
+   "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/dwell-icon.png",
+   "version": "1.2",
+   "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/dwell-1.2-ios18/Dwell-1.2-ios18-test.ipa",
+   "size": 140047607,
+   "versionDate": "2026-12-05",
+   "minOSVersion": "18.0"
   }
  ],
  "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/icon.png"
