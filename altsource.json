@@ -1115,8 +1115,15 @@
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
       "subtitle": "五源音乐聚合：网易云、QQ、酷狗、汽水、波点",
-      "localizedDescription": "Coda 上游 v0.1.4（build 8）原版 IPA，未签名，最低 iOS 16.0。五源音乐聚合，扫码或导入凭证登录，支持自定义音源。本版修复自定义音源与 QQ 音乐播放、iOS 从文件导入音源无反应，新增音源延迟检测，五平台统一播放链路（官方音源 → 自定义音源 → 其他平台 → 试听片段）。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Coda 上游 v0.1.7（build 102）原版 IPA，未签名，最低 iOS 16.0。五源音乐聚合，扫码或导入凭证登录，支持自定义音源。本版登录新增短信验证码与网页登录，新增实验性动态封面（默认关闭），修复 iOS 18 音乐库快捷入口占满 CPU、播放页缩放转场等问题。安装包备份在 guoc27887-ux/Coda 的 v0.1.7 发布。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/guoc27887-ux/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.1.4",
           "date": "2026-11-30",
@@ -1126,10 +1133,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/coda-icon.png",
-      "version": "0.1.4",
-      "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/coda-0.1.4/Coda-iOS-0.1.4.ipa",
-      "size": 8940737,
-      "versionDate": "2026-11-30",
+      "version": "0.1.7",
+      "downloadURL": "https://github.com/guoc27887-ux/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583,
+      "versionDate": "2026-12-14",
       "minOSVersion": "16.0"
     },
     {
