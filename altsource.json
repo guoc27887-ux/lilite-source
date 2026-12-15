@@ -12,6 +12,13 @@
       "localizedDescription": "LiLite 上游原版，未签名，下载后在 LCSign 里用自己的证书签名安装。v1.0.15 起最低 iOS 17。",
       "versions": [
         {
+          "version": "1.0.79",
+          "date": "2026-12-15T19:03:14Z",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+          "size": 40071096,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.78",
           "date": "2026-12-14T16:46:20Z",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
@@ -530,10 +537,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/icon.png",
-      "version": "1.0.78",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-      "size": 39962599,
-      "versionDate": "2026-12-14T16:46:20Z",
+      "version": "1.0.79",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+      "size": 40071096,
+      "versionDate": "2026-12-15T19:03:14Z",
       "minOSVersion": "17.0"
     },
     {
