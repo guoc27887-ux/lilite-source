@@ -1216,8 +1216,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.3.12-pre（build 10171）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版新增全局自定义背景壁纸（相册上传、调节遮罩浓度/模糊度/卡片不透明度，覆盖信息流、详情、「我」页、消息、个人主页与搜索），调整「倒序浏览」刷新逻辑先回顶并将新微博补在原顶部上方，部分固定短选项设置弹窗改为下拉菜单并统一 Anywhere 首字母大写，底栏自定义可选项目新增「跳转到底栏自定义设置」快捷入口。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.3.13-pre（build 10172）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版修复视频全屏旋转动画卡顿，并在「设置 → 图片与视频」新增默认清晰度（自动/原画/高清/标清）与播完后动作（什么都不做/退出播放/循环播放）选项；个人主页筛选菜单新增「按时间分组」与「瀑布流聚合」开关，支持相册与视频按月自动分组、堆叠聚合及快速跳转指定年份月份；为个人主页微博、相册与视频页签补充排版骨架图，月份选择器升级为 COUI 对话框与参考库风格双滚轮样式。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.3.13-pre",
+          "date": "2026-12-17T12:24:05Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.3.13-pre/Cobo-1.3.13-pre-unsigned.ipa",
+          "size": 24149028,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.3.12-pre",
           "date": "2026-12-17T01:49:59Z",
@@ -1255,10 +1262,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.3.12-pre",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.3.12-pre/Cobo-1.3.12-pre-unsigned.ipa",
-      "size": 23921651,
-      "versionDate": "2026-12-17T01:49:59Z",
+      "version": "1.3.13-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.3.13-pre/Cobo-1.3.13-pre-unsigned.ipa",
+      "size": 24149028,
+      "versionDate": "2026-12-17T12:24:05Z",
       "minOSVersion": "17.0"
     }
   ],
