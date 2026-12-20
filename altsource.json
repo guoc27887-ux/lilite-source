@@ -1281,6 +1281,29 @@
       "size": 24790080,
       "versionDate": "2026-12-19T14:04:05Z",
       "minOSVersion": "17.0"
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "3u 授权与加密 IPA 安装（上游原版）",
+      "localizedDescription": "3uFPSync-iOS 上游 v1.0.1（build 1）原版未签名 IPA，最低 iOS 17.0。把 3u 的 FairPlay 授权写进手机，之后可在手机上安装 3uTools 下载的加密 IPA，内置 LocalDevVPN 与回环隧道。签名须带 NetworkExtension 与 App Group 权限（entitlements 见上游 release），安装需远程配对记录与 Wi-Fi。在 LCSign 里用自己的证书签名安装。",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-20T05:48:51Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.1/3uFPSync-iOS-1.0.1-unsigned.ipa",
+          "size": 5786037,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/3ufpsync-icon.png",
+      "version": "1.0.1",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.1/3uFPSync-iOS-1.0.1-unsigned.ipa",
+      "size": 5786037,
+      "versionDate": "2026-12-20T05:48:51Z",
+      "minOSVersion": "17.0"
     }
   ],
   "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/icon.png"
