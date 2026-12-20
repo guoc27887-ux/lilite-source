@@ -1216,8 +1216,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.4.0（build 10174）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：重构私信群聊体验并支持动图与语音评论；适配折叠屏竖向侧栏与安全区布局，改善自定义背景下的顶栏模糊连续性与搜索栏质感；新增底栏独立刷新按钮位置调整，修复连续点赞误报频控及退出视频后后台音乐未恢复的问题；支持微博正文、评论区与看图页 GIF 动图播放并提供自动播放开关，接入评论区真实语音评论播放，并支持删除本人评论；重构消息页与私信群聊为独立卡片与可左右滑动筛选，新增会话消息数、未读回顶、消息引用定位、群信息/群设置/群公告菜单、动画表情、图片短链解析与 @ 提及跳转，修复未读群聊重复累加的问题。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.4.1-pre（build 10175）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：新增个人主页四套头部样式切换与性别标识开关；重排个人主页头部并支持分别配置「我的主页」与「常规博主」的四套可选样式（右侧单行、右侧双层、按钮上封面、居中对称），提供可视化预览及「显示编辑资料按钮」开关；接入博主微博粉丝群入口与认证标识展示，优化性别标识配色并在「用户标识显示」中新增「显示性别标识」开关；统一关注与编辑资料按钮为次级胶囊样式并保持关注切换前后等宽，优化右侧双层与按钮上封面高度对齐及右侧单行防换行表现，并补齐亿级计数格式化；优化点赞失败后的跨通道回落机制，统一弹窗与底部面板边距、恢复主页封面直边衔接，并为单行输入框统一增加清除按钮；恢复设置页各卡片组的独立小标题，不再以大标题合并覆盖子分组标题。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.4.1-pre",
+          "date": "2026-12-20T11:02:25Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.1-pre/Cobo-1.4.1-pre-unsigned.ipa",
+          "size": 25253292,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-19T14:04:05Z",
@@ -1276,10 +1283,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.4.0",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.0/Cobo-1.4.0-unsigned.ipa",
-      "size": 24790080,
-      "versionDate": "2026-12-19T14:04:05Z",
+      "version": "1.4.1-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.1-pre/Cobo-1.4.1-pre-unsigned.ipa",
+      "size": 25253292,
+      "versionDate": "2026-12-20T11:02:25Z",
       "minOSVersion": "17.0"
     },
     {
