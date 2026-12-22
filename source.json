@@ -1216,8 +1216,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.4.4-pre（build 10178）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：新增操作触发风控安全验证时的内嵌验证窗口；新增纯黑模式并将深色模式改为下拉选择；新增超话内搜索与字号滑动条，并优化个人主页资料编辑与多封面解析；支持自定义底栏微博按钮点击行为，并新增双击快进与快进按钮开关；修复私信与群聊引用定位、发图显示、视频发送及回底按钮体验；修复宽屏双栏对齐、瀑布流切换闪烁与 iPad 瀑布流滑动卡顿，并拆分为两个默认关闭的宽屏开关。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.4.5-pre（build 10179）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：新增宽屏瀑布流双指捏合切换列数及对应设置选项，默认关闭；新增首页左下角融合球显示开关，并将融合球显示开关统一收纳至「顶栏与底栏 → 融合球设置」二级页；支持进入热搜不自动弹出键盘，并新增搜索历史开关；修复搜索最新结果时的续翻页稳定性问题；修复平板双栏模式下底部导航栏被右侧分栏遮挡的问题。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.4.5-pre",
+          "date": "2026-12-22T08:58:23Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.5-pre/Cobo-1.4.5-pre-unsigned.ipa",
+          "size": 25938106,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.4.4-pre",
           "date": "2026-12-22T04:06:18Z",
@@ -1304,10 +1311,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.4.4-pre",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.4-pre/Cobo-1.4.4-pre-unsigned.ipa",
-      "size": 25817475,
-      "versionDate": "2026-12-22T04:06:18Z",
+      "version": "1.4.5-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.5-pre/Cobo-1.4.5-pre-unsigned.ipa",
+      "size": 25938106,
+      "versionDate": "2026-12-22T08:58:23Z",
       "minOSVersion": "17.0"
     },
     {
