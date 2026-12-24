@@ -1216,8 +1216,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.4.6-pre（build 10180）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：新增群信息、群成员与头衔及查找聊天记录二级页面，支持显示关联超话名称与查看下载群文件，补全帖子内群链接入群与博主主页粉丝群展示；支持私信与群聊消息撤回、重新编辑与长按头像 @ 提及，点击引用条默认预览并旁置定位按钮，修复引用远端图片定位与预览错位；支持转发同时评论与评论同时转发，新增微博刷新数量提示浮条，并在返回热搜列表时保留原浏览位置；修复特别关注漏帖并优化关注流与超话多通道拉取，同时为本地关注账号选择列表添加账号头像；他人主页新增私信入口，账号管理标注网页登录并说明受限功能，多封面自动轮播补充登录方式提示；限制消息聚合页入口摘要为单行省略，统一全仓对话框输入框为下划线样式，并修复快捷切换账号菜单多行重叠。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.4.7-pre（build 10181）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：新增推荐流卡片「不感兴趣」，恢复进入搜索与热搜自动弹出键盘并在设置中提供开关，同时新增正文长按链接复制总开关；新增科技、体育与 ACG 热搜分类榜单，并支持在「设置 → 搜索与热搜」自定义热搜榜单；新增特别关注新微博后台轮询提醒、聊天未读提示最小条数设置及消息页左下角融合球开关；支持收藏夹按收藏时间排序并精简排序菜单，切换排序时保持当前滚动位置，将微博浏览分栏改名「聚合消息」；优化推荐页顶栏模糊与搜索展开、信息流卡片渲染流畅度，修复卡片展开与收回动画闪烁及未读消息计数与定位错误。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.4.7-pre",
+          "date": "2026-12-24T16:41:53Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.7-pre/Cobo-1.4.7-pre-unsigned.ipa",
+          "size": 26547651,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.4.6-pre",
           "date": "2026-12-23T09:09:15Z",
@@ -1318,10 +1325,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.4.6-pre",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.6-pre/Cobo-1.4.6-pre-unsigned.ipa",
-      "size": 26439413,
-      "versionDate": "2026-12-23T09:09:15Z",
+      "version": "1.4.7-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.7-pre/Cobo-1.4.7-pre-unsigned.ipa",
+      "size": 26547651,
+      "versionDate": "2026-12-24T16:41:53Z",
       "minOSVersion": "17.0"
     },
     {
