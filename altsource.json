@@ -1216,8 +1216,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.4.8-pre（build 10182）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：升级微博客户端协议并新增垂类热搜完整榜，支持在热搜榜单设置中自动拉取垂类分榜并与常规榜单混合排序；统一底栏自定义、编辑中间栏列表、媒体顶栏、自定义微博菜单与热搜榜单五个排序设置页为「效果预览 → 排序项 → 选项与开关」三段布局，并支持自定义微博菜单排序；新增看图页与长按菜单统一底部「分享图片」面板，支持快选私信发图、按真实格式分享到外部应用与保存原图，并优化展开过渡动画与菜单样式；支持超话签到触发风控时直接弹出安全验证窗口完成验证；修复聊天页未读消息定位报错与定位后被顶栏遮挡的问题。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.4.9-pre（build 10183）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：全面优化首页、消息列表、个人主页、帖子详情与私信/群聊的实时模糊滚动流畅度，并统一由前端库绘制顶栏与底栏模糊以消除展开菜单时的顶部闪烁；优化冷启动、首次切页、首次进入设置与设置搜索输入体验，并内置全链路预编译配置显著缩短冷启动耗时；新增搜索发现页与热搜榜扫光骨架图，修复话题页首帧闪现空态并新增看图/看视频默认隐藏顶栏开关；支持从通知列表点击评论直达正文并高亮定位对应评论，新增评论按钮直接唤起输入框与键盘的设置开关；修复私信与群聊中长文字引用消息点击定位失败的问题；新增 GPL-3.0 开源协议并在「关于」页展示协议信息。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.4.9-pre",
+          "date": "2026-12-26T09:52:44Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.9-pre/Cobo-1.4.9-pre-unsigned.ipa",
+          "size": 26912473,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.4.8-pre",
           "date": "2026-12-25T06:20:11Z",
@@ -1332,10 +1339,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.4.8-pre",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.8-pre/Cobo-1.4.8-pre-unsigned.ipa",
-      "size": 26724300,
-      "versionDate": "2026-12-25T06:20:11Z",
+      "version": "1.4.9-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.9-pre/Cobo-1.4.9-pre-unsigned.ipa",
+      "size": 26912473,
+      "versionDate": "2026-12-26T09:52:44Z",
       "minOSVersion": "17.0"
     },
     {
