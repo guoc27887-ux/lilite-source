@@ -9,21 +9,21 @@
       "bundleIdentifier": "com.lmengchina.tvbox.ios",
       "developerName": "LumaVista",
       "subtitle": "猫源壳聚合播放器（原 LumaVista）",
-      "localizedDescription": "Solis 1.0.5（build 73）猫源壳聚合播放器，原名 LumaVista。已去掉作者商店描述文件与签名（原包带 iCloud 权限，共享证书重签会闪退），在 LCSign 里用自己的证书签名安装。最低 iOS 18.0。导入猫源订阅使用，iCloud 同步在重签版不可用。未真机验证。",
+      "localizedDescription": "Solis 1.0.5（build 73）猫源壳聚合播放器，原名 LumaVista。已去作者商店描述文件与签名，并 patch 掉启动时 CloudKit iCloud 容器创建（重签版无 iCloud 权限，原版打开即闪退），iCloud 同步不可用。在 LCSign 里用自己的证书签名安装。最低 iOS 18.0。未真机验证，闪退请发崩溃日志。",
       "versions": [
         {
           "version": "1.0.5",
           "buildVersion": "73",
           "date": "2026-12-27",
-          "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/solis-1.0.5-73/Solis-1.0.5-73-unsigned.ipa",
-          "size": 191365791,
+          "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/solis-1.0.5-73/Solis-1.0.5-73-unsigned-ckfix.ipa",
+          "size": 191365788,
           "minOSVersion": "18.0"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/solis-icon.png",
       "version": "1.0.5",
-      "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/solis-1.0.5-73/Solis-1.0.5-73-unsigned.ipa",
-      "size": 191365791,
+      "downloadURL": "https://github.com/guoc27887-ux/lilite-source/releases/download/solis-1.0.5-73/Solis-1.0.5-73-unsigned-ckfix.ipa",
+      "size": 191365788,
       "minOSVersion": "18.0"
     },
     {
