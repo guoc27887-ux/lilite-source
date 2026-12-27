@@ -5,6 +5,28 @@
   "description": "LCSign 软件源：LiLite 上游原版（liuliuya2333）与 PiliNara（tunecc 的 fork），下载地址均直指各自 GitHub 发布页的未签名 IPA，下载后在 LCSign 里用自己的证书签名安装。",
   "apps": [
     {
+      "name": "Geekbench 6",
+      "bundleIdentifier": "com.primatelabs.ios.geekbench6",
+      "developerName": "Primate Labs",
+      "subtitle": "旧版跑分（App Store 已下架）",
+      "localizedDescription": "Geekbench 6.7.0（build 603621）旧版跑分，App Store 已下架被 Geekbench 7 取代。最低 iOS 15.0。在 LCSign 里用自己的证书签名安装。未真机验证。",
+      "versions": [
+        {
+          "version": "6.7.0",
+          "buildVersion": "603621",
+          "date": "2026-04-14",
+          "downloadURL": "https://archive.org/download/decrypt-download-com.primatelabs.ios.geekbench6/%5Bdecrypt.download%5D%20com.primatelabs.ios.geekbench6-6.7.0.ipa",
+          "size": 186229093,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/geekbench6-icon.png",
+      "version": "6.7.0",
+      "downloadURL": "https://archive.org/download/decrypt-download-com.primatelabs.ios.geekbench6/%5Bdecrypt.download%5D%20com.primatelabs.ios.geekbench6-6.7.0.ipa",
+      "size": 186229093,
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "Solis",
       "bundleIdentifier": "com.lmengchina.tvbox.ios",
       "developerName": "LumaVista",
