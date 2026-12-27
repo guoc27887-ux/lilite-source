@@ -1238,8 +1238,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.4.9-pre（build 10183）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：全面优化首页、消息列表、个人主页、帖子详情与私信/群聊的实时模糊滚动流畅度，并统一由前端库绘制顶栏与底栏模糊以消除展开菜单时的顶部闪烁；优化冷启动、首次切页、首次进入设置与设置搜索输入体验，并内置全链路预编译配置显著缩短冷启动耗时；新增搜索发现页与热搜榜扫光骨架图，修复话题页首帧闪现空态并新增看图/看视频默认隐藏顶栏开关；支持从通知列表点击评论直达正文并高亮定位对应评论，新增评论按钮直接唤起输入框与键盘的设置开关；修复私信与群聊中长文字引用消息点击定位失败的问题；新增 GPL-3.0 开源协议并在「关于」页展示协议信息。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.4.10-pre（build 10184）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版：优化 Android 首页滚动、底栏切换与进出微博详情的渲染流畅度，消除转场掉帧与闪屏；修复底栏切换时顶栏模糊提前消失、背景发灰与极简顶栏误上缩，以及退出微博详情或大图后快速上滑时内容遮挡顶栏、长微博退回时压住底栏的问题；扩充底栏左下角融合球可选功能；修复 Android 与 iOS 保存实况照片退化为静态图的问题；支持大屏设备观看视频时保持当前方向并居中播放。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.4.10-pre",
+          "date": "2026-12-27T09:32:12Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.10-pre/Cobo-1.4.10-pre-unsigned.ipa",
+          "size": 27010527,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.4.9-pre",
           "date": "2026-12-26T09:52:44Z",
@@ -1361,10 +1368,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.4.9-pre",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.9-pre/Cobo-1.4.9-pre-unsigned.ipa",
-      "size": 26912473,
-      "versionDate": "2026-12-26T09:52:44Z",
+      "version": "1.4.10-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.4.10-pre/Cobo-1.4.10-pre-unsigned.ipa",
+      "size": 27010527,
+      "versionDate": "2026-12-27T09:32:12Z",
       "minOSVersion": "17.0"
     },
     {
