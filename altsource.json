@@ -1260,8 +1260,15 @@
       "bundleIdentifier": "com.cobo.app",
       "developerName": "Costben",
       "subtitle": "微博第三方客户端（上游原版）",
-      "localizedDescription": "Cobo 上游 v1.5.1-pre（build 10186）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版优化个人主页首帧进入加载与封面连续圆角过渡，上滑吸顶支持博主昵称原生跑马灯，新增搜索/筛选收进「更多」、吸顶头像胶囊开关及个人主页「更多」菜单自定义排序与显隐；修复未登录查看部分账号主页误显示无微博、视频横屏二次旋转异常及退出全屏后详情页列表下跳、看图页顶栏页码与操作按钮重叠、滑动自动隐藏浮动栏时双行顶栏模糊冻结等问题；优化点赞失败回落重试，减少重复触发风控限频。在 LCSign 里用自己的证书签名安装。",
+      "localizedDescription": "Cobo 上游 v1.5.2-pre（build 10187）原版未签名 IPA，最低 iOS 17.0。微博第三方客户端，Kotlin Multiplatform。本版支持发布微博时选择或搜索超话并控制是否同步到微博主页，超话顶栏可直接发帖；关注流默认过滤已关注博主被逆序插队的旧热推与超话置顶推送（设置里有显示开关）；优化个人主页滑动与页面转场流畅度，修复超话与消息双行顶栏标签模糊、切入消息页底栏闪烁、长卡片退回底栏下方短暂空白；修复长图模糊与首帧偏移、隐藏顶栏看图拖拽时系统栏反复切换、视频横屏二次旋转与退出全屏异常；宽屏瀑布流搜索改多列展示并修复相关滚动/点赞/转场异常；修复点赞与收藏页加载过早终止漏显历史内容、定位回复评论时误提示已被屏蔽规则隐藏。在 LCSign 里用自己的证书签名安装。",
       "versions": [
+        {
+          "version": "1.5.2-pre",
+          "date": "2026-12-31T08:49:58Z",
+          "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.5.2-pre/Cobo-1.5.2-pre-unsigned.ipa",
+          "size": 27384775,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.5.1-pre",
           "date": "2026-12-29T15:13:21Z",
@@ -1404,10 +1411,10 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/guoc27887-ux/lilite-source/main/cobo-icon.png",
-      "version": "1.5.1-pre",
-      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.5.1-pre/Cobo-1.5.1-pre-unsigned.ipa",
-      "size": 27169715,
-      "versionDate": "2026-12-29T15:13:21Z",
+      "version": "1.5.2-pre",
+      "downloadURL": "https://github.com/Costben/COBO/releases/download/v1.5.2-pre/Cobo-1.5.2-pre-unsigned.ipa",
+      "size": 27384775,
+      "versionDate": "2026-12-31T08:49:58Z",
       "minOSVersion": "17.0"
     },
     {
